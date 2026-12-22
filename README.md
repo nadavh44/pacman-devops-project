@@ -382,5 +382,8 @@ Cleaning up cloud resources after completing the project is a recommended AWS be
 
 ---
 
+## Known limitations
+Uses Node.js 8 and MongoDB 3.4, both end-of-life. Upgrading them is a planned improvement.
+
 ## Credits
 Pac-Man application by Ivan Font (GPLv3). The DevOps implementation (deployment, CI/CD and infrastructure setup) was added as part of this project.
