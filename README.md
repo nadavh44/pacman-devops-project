@@ -381,3 +381,6 @@ Cleaning up cloud resources after completing the project is a recommended AWS be
 </p>
 
 ---
+
+## Credits
+Pac-Man application by Ivan Font (GPLv3). The DevOps implementation (deployment, CI/CD and infrastructure setup) was added as part of this project.
